@@ -1,6 +1,6 @@
 بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
 
-# 🌸 Eslem Nur | İlham & Kod
+# 🌸 Eslem Nur Çetin | Ilm & Code
 
 > "Ey Rabbim! İlmimizi artır." — رَبِّ زِدْنِى عِلْمًا
 
