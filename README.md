@@ -1,7 +1,7 @@
 بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
 # In the Name of Allah, the Most Gracious, the Most Merciful
 
-# 🌸 Eslem Nur | Ilm & Code
+# 🌸 Eslem Nur Çetin | Ilm & Code
 
 [English](./README.md) | [Türkçe](./README.tr.md)
 
