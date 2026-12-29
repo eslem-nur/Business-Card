@@ -197,20 +197,16 @@ showToast(`${newTheme === 'dark' ? currentT.themeDark : currentT.themeLight}`);
 loadTheme();
 }
 
-// ========== 4 TASARIM ARASINDA GEÇİŞ ==========
+// ========== 2 TASARIM ARASINDA GEÇİŞ ==========
 function initDesignSelector() {
-// Ön ve arka yüz PNG'lerini buraya yaz!
+
 const frontDesigns = [
-'Png/Style-1.png',
 'Png/Style-2.png',
-'Png/Style-3.png',
 'Png/Style-4.png'
 ];
 
 const backDesigns = [
-'Png/Style-1-back.png',
 'Png/Style-2-back.png',
-'Png/Style-3-back.png',
 'Png/Style-4-back.png'
 ];
 
